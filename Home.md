@@ -1,5 +1,4 @@
-Contact: project.shootoff@gmail.com
-
+Contact: project.shootoff@gmail.com <br/>
 YouTube: http://www.youtube.com/channel/UC8vMpX8x-crjduJ99TR3sAA
 
 TOC: 
