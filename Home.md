@@ -1,1 +1,2 @@
-Welcome to the ShootOFF wiki!
+Contact: project.shootoff@gmail.com
+Laser Dry Fire Hardware
