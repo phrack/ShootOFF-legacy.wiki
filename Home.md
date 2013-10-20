@@ -4,4 +4,5 @@ YouTube: http://www.youtube.com/channel/UC8vMpX8x-crjduJ99TR3sAA
 TOC: 
 
 [Adding A Virtual Target](https://github.com/phrack/ShootOFF/wiki/Adding-A-Virtual-Target)<br/>
+[Creating A Virtual Target](https://github.com/phrack/ShootOFF/wiki/Creating-A-Virtual-Target)<br/>
 [Laser Dry Fire Hardware](https://github.com/phrack/ShootOFF/wiki/Laser-Dry-Fire-Hardware)
