@@ -1,2 +1,5 @@
 Contact: project.shootoff@gmail.com
-Laser Dry Fire Hardware
+
+TOC: 
+
+[Laser Dry Fire Hardware](https://github.com/phrack/ShootOFF/wiki/Laser-Dry-Fire-Hardware)
