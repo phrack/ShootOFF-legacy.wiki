@@ -1,6 +1,6 @@
 Virtual targets are located in the targets folder along with a PNG version of the same target that you can print and tape to your wall. Any virtual target that is in the targets folder is listed under the Add Target menu:
 
-![The Add Target menu showing targets.](http://i.imgur.com/TfDxEta.png)
+![The Add Target menu showing targets.](http://i.imgur.com/MAPNfnu.png)
 
 Clicking one of the listed targets automatically adds the target to the webcam feed:
 
