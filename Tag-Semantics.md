@@ -1,6 +1,6 @@
 Tags provide meaning to targets and target regions, which allow ShootOFF to do interesting things when a specific region is shot. At this time, all target wide tags are internal and set by the framework, however you can add as many tags as you'd like to target regions in the [Target Editor](https://github.com/phrack/ShootOFF/wiki/Creating-A-Virtual-Target). Tags can be broadly classified in one of two categories: training protocol tags and command tags.
 
-# Training Protocol Tags
+###  Training Protocol Tags
 
 Training protocol tags are used by training protocols to determine what should happen when a specific region is shot. You can add your own tags when making your own training protocol if you'd like, but you should re-use previously used tags if at all possible to keep tag semantics consistent. The following tags have been used in existing training protocols:
 
@@ -9,7 +9,7 @@ Training protocol tags are used by training protocols to determine what should h
 
 Training protocol tags are only used if a training protocol is selected.
 
-# Command Tags
+### Command Tags
 
 Command tags are in the form command:method_name(parameter1, ..., parameterN) where method_name is a framework method that will be called every single time the region is shot, even if a training protocol is not selected. The framework currently supports the following command tags:
 
