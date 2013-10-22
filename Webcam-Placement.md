@@ -8,4 +8,4 @@ This warning will only show once in any given run of ShootOFF. Clicking yes will
 
 ![Interference feed.](http://i.imgur.com/sPb1Gkb.png)
 
-You should use the interference feed if you need help determining the source of interference.
+You should use the interference feed if you need help determining the source of interference. When using the interference feed, your goal should be for the feed to be entirely black.
