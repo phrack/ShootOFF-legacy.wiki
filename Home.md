@@ -1,12 +1,15 @@
 Contact: project.shootoff@gmail.com <br/>
 YouTube: http://www.youtube.com/channel/UC8vMpX8x-crjduJ99TR3sAA
 
-TOC: 
+### Using ShootOFF 
 
 [Adding a Virtual Target](https://github.com/phrack/ShootOFF/wiki/Adding-A-Virtual-Target)<br/>
 [Creating a Virtual Target](https://github.com/phrack/ShootOFF/wiki/Creating-A-Virtual-Target)<br/>
 [Tag Semantics](https://github.com/phrack/ShootOFF/wiki/Tag-Semantics)<br/>
 [Webcam Placement](https://github.com/phrack/ShootOFF/wiki/Webcam-Placement)<br/>
 [How Shot Detection Works](https://github.com/phrack/ShootOFF/wiki/How-Shot-Detection-Works)<br/>
+
+### Additional Information
+
 [Laser Dry Fire Hardware](https://github.com/phrack/ShootOFF/wiki/Laser-Dry-Fire-Hardware) <br/>
 [Alternative Software](https://github.com/phrack/ShootOFF/wiki/Alternative-Software)
