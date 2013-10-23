@@ -5,7 +5,7 @@ Tags provide meaning to targets and target regions, which allow ShootOFF to do i
 Training protocol tags are used by training protocols to determine what should happen when a specific region is shot. You can add your own tags when making your own training protocol if you'd like, but you should re-use previously used tags if at all possible to keep tag semantics consistent. The following tags have been used in existing training protocols:
 
 * points:integer_num_points (e.g. points:5) -- the Shoot for Score training protocol uses this tag to add the specified number of points to your overall score when you shoot a region with a points tag attached to it.
-* subtarget:name (e.g. subtarget:bravo, subtarget:5, etc.) -- the Random Shooter training protocol uses this tag to determine which subtarget you shot. If you miss the region you are supposed to shoot, it repeats for you which subtarget you were supposed to hit.
+* subtarget:name (e.g. subtarget:bravo, subtarget:5, etc.) -- the Random Shoot training protocol uses this tag to determine which subtarget you shot. If you miss the region you are supposed to shoot, it repeats for you which subtarget you were supposed to hit.
 
 Training protocol tags are only used if a training protocol is selected.
 
