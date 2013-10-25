@@ -6,6 +6,7 @@ YouTube: http://www.youtube.com/channel/UC8vMpX8x-crjduJ99TR3sAA
 [Adding a Virtual Target](https://github.com/phrack/ShootOFF/wiki/Adding-A-Virtual-Target)<br/>
 [Creating a Virtual Target](https://github.com/phrack/ShootOFF/wiki/Creating-A-Virtual-Target)<br/>
 [Tag Semantics](https://github.com/phrack/ShootOFF/wiki/Tag-Semantics)<br/>
+[Configuration](https://github.com/phrack/ShootOFF/wiki/Configuration)
 [Webcam Placement](https://github.com/phrack/ShootOFF/wiki/Webcam-Placement)<br/>
 [How Shot Detection Works](https://github.com/phrack/ShootOFF/wiki/How-Shot-Detection-Works)<br/>
 
