@@ -9,6 +9,7 @@ YouTube: http://www.youtube.com/channel/UC8vMpX8x-crjduJ99TR3sAA
 [Configuration](https://github.com/phrack/ShootOFF/wiki/Configuration)<br/>
 [Webcam Placement](https://github.com/phrack/ShootOFF/wiki/Webcam-Placement)<br/>
 [How Shot Detection Works](https://github.com/phrack/ShootOFF/wiki/How-Shot-Detection-Works)<br/>
+[Making a ShootOFF Package](https://github.com/phrack/ShootOFF/wiki/Making-a-ShootOFF-Package)
 
 ### Additional Information
 
