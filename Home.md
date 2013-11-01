@@ -3,6 +3,7 @@ YouTube: http://www.youtube.com/channel/UC8vMpX8x-crjduJ99TR3sAA
 
 ### Using ShootOFF 
 
+[Getting Started](https://github.com/phrack/ShootOFF/wiki/Getting-Started)<br/>
 [Adding a Virtual Target](https://github.com/phrack/ShootOFF/wiki/Adding-A-Virtual-Target)<br/>
 [Creating a Virtual Target](https://github.com/phrack/ShootOFF/wiki/Creating-A-Virtual-Target)<br/>
 [Tag Semantics](https://github.com/phrack/ShootOFF/wiki/Tag-Semantics)<br/>
