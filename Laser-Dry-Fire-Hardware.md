@@ -2,7 +2,7 @@
 
 [LaserLyte](http://www.laserlyte.com/)
 
-Laser Ammo and LaserLyte both sell products that can be used with your existing gun. However, reviews on Amazon show serious QA issues with products from both companies. Many reviewers state that items are dead on arrival or break after very little use.
+Laser Ammo and LaserLyte both sell products that can be used with your existing gun. However, reviews on Amazon suggest QA issues with products from both companies. Many reviewers state that items are dead on arrival or break after very little use.
 
 [NextLevel Training](http://nextleveltraining.com/product_list)
 
