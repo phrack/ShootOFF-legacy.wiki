@@ -8,7 +8,7 @@ ShootOFF can be configured by either the command line or GUI. In general, the fo
 
 To edit the options via the GUI click File -> Preferences.
 
-![The shootoff preferences window.](http://i.imgur.com/hcR52l4.png)
+![The shootoff preferences window.](http://i.imgur.com/2EfHlcg.png)
 
 Clicking OK will update your settings for the current ShootOFF session and persist the changes across sessions. Clicking Cancel or closing the preferences window will discard any setting changes you made.
 
