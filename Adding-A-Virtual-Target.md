@@ -15,3 +15,7 @@ You can add as many virtual targets as you want, including copies of a target al
 The selected target is darkened and all of its regions have a white outline:
 
 ![A target darkened to show it has been selected.](http://i.imgur.com/MQsSk1F.png)
+
+Windows users should note that oval shapes do not support transparency; this is a long standing bug in the GUI toolkit we use. To work around this issue when adding a target only all ovals will be approximated using a many-sided regular polygon for the selected target. This will help you precisely place and align the virtual target with the paper target:
+
+![A target with ovals selected on Windows.](http://i.imgur.com/lYiajH1.png)
