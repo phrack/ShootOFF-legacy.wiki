@@ -13,8 +13,5 @@ Training protocol tags are only used if a training protocol is selected.
 
 Command tags are in the form command:method_name(parameter1, ..., parameterN) where method_name is a framework method that will be called every single time the region is shot, even if a training protocol is not selected. The parenthesis are left off when there are no parameters accepted. The framework currently supports the following command tags:
 
-* <b>clear_target</b>: performs the same operation as clicking the "Clear Shots" button, which deletes all shot markers on the webcam feed and resets whatever training protocol is loaded. 
-
-The follow ideas may be implemented as command tags in the future:
-
-* <b>play_sound(sound_file)</b>: plays sound_file, a .wav file accessible to ShootOFF, over the user's speakers.
+* <b>clear_target</b>: performs the same operation as clicking the "Clear Shots" button, which deletes all shot markers on the webcam feed and resets whatever training protocol is loaded. (Added in 1.0)
+* <b>play_sound(sound_file)</b>: plays sound_file, a .wav file accessible to ShootOFF, over the user's speakers (e.g. play_sound(sounds/metal_clang.wav) ). (Added in 1.1)
