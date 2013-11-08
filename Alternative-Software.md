@@ -20,6 +20,14 @@ iMarksman is fairly expensive because it requires you to have a projector and it
 
 A company called iDryfire makes an iPhone app that contains a simple shot timer and shot detection, but little else as far as we can tell: 
 
+http://www.ocats.com/optical-computer-aided-training-ocat-system-overview
+
+OutWest Systems sells a laser shot detector that also has the capability to detect shots on targets using live fire at the shooting range. They have a number of different options that vary the price, but all are expensive and most come with hardware lock-in.
+
+www.lasershot.com
+
+Laser Shot sells another expensive laser shot detector that utilizes a projector. They sell additional games and what ShootOFF calls training protocols separately for about as much as a new console game. One interesting point is that they support detecing infrared shots, which would eliminate the interference concerns ShootOFF uses a multi-faceted approach to address. While they sell hardware, their choices appear to be a suggestion as to what works well (i.e. you don't appear to be locked into using their hardware).
+
 http://www.idryfire.com/
 
 This solution might be nice for dry firing while on the road. This is by far the cheapest commercial alternative to ShootOFF. ShootOFF does not currently run on mobile devices, however it could be converted to run on Android by replacing the user interface with a more mobile-friendly one.
