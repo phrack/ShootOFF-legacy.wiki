@@ -14,6 +14,10 @@ Right now you cannot change the resolution of the webcam feed because increasing
 
 These kinds of camera issues are actually one of the reasons why all of the commercial [alternatives](https://github.com/phrack/ShootOFF/wiki/Alternative-Software) only support one platform.
 
+### How do I save my feed as an image in a format other than EPS?
+
+You must have [Ghostscript](http://www.ghostscript.com/download/gsdnld.html) installed and in your path to save your feed in a format other than EPS. With Ghostscript installed, you will be able to save the feed as a GIF, JPEG, or PNG in addition to EPS. Note that due to an oddity in the GUI toolkit we use, you must include the extension when naming the file on Windows.
+
 ### Will ShootOFF be ported to mobile?
 
 OpenCV and Python are both supported fairly well on Android. It is likely that ShootOFF can be ported to Android by simply replacing the GUI with a mobile friendly version, but it's also possible that a few bugs will show up that effect only Android. Supporting other mobile platforms is harder. iOS does have OpenCV support and some support for Python, but it's harder to add additional Python modules to iOS (e.g. numpy). 
