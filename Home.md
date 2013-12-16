@@ -8,6 +8,7 @@ YouTube: http://www.youtube.com/channel/UC8vMpX8x-crjduJ99TR3sAA
 [Shot Timer](https://github.com/phrack/ShootOFF/wiki/Shot-Timer)<br/>
 [Creating a Virtual Target](https://github.com/phrack/ShootOFF/wiki/Creating-A-Virtual-Target)<br/>
 [Tag Semantics](https://github.com/phrack/ShootOFF/wiki/Tag-Semantics)<br/>
+[Testing Virtual Targets, Tags, and Training Protocols](https://github.com/phrack/ShootOFF/wiki/Testing-Virtual-Targets,-Tags,-and-Training-Protocols)<br/>
 [Configuration](https://github.com/phrack/ShootOFF/wiki/Configuration)<br/>
 [Webcam Placement](https://github.com/phrack/ShootOFF/wiki/Webcam-Placement)<br/>
 [How Shot Detection Works](https://github.com/phrack/ShootOFF/wiki/How-Shot-Detection-Works)<br/>
