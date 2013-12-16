@@ -7,7 +7,7 @@ Training protocol tags are used by training protocols to determine what should h
 * points:integer_num_points (e.g. points:5) -- the Shoot for Score training protocol uses this tag to add the specified number of points to your overall score when you shoot a region with a points tag attached to it.
 * subtarget:name (e.g. subtarget:bravo, subtarget:5, etc.) -- the Random Shoot training protocol uses this tag to determine which subtarget you shot. If you miss the region you are supposed to shoot, it repeats for you which subtarget you were supposed to hit.
 
-Training protocol tags are only used if a training protocol is selected.
+Training protocol tags are only used if a training protocol is selected. You should [test](https://github.com/phrack/ShootOFF/wiki/Testing-Virtual-Targets,-Tags,-and-Training-Protocols) your training protocol to ensure it uses your tags as you intended.
 
 ### Command Tags
 
