@@ -13,3 +13,11 @@ The SIRT Training pistol comfortably supports semi-auto dry fire and doesn't com
 [Laser Shot](http://www.lasershot.com/shop-online/firearms.html)
 
 Laser Shot sells laser trainers in a number of form factors if you're looking for an alternative to the Glock trainer from SIRT, but they provide essentially no information about their trainers. The products are generally priced comparable to SIRT's trainer, but it is not clear that they achieve feature parity.
+
+[AIMTech Systems](www.aimtechsystems.com/)
+
+AIMTech makes bore inserts for handguns and shotguns, and barrel mounted systems for AR-15 and AK-47 platforms. AIMTech claims to have notably better battery life than other offerings.
+
+Review: http://www.thetruthaboutguns.com/2013/12/foghorn/gear-review-aimtech-laser-training-system/
+
+The cost claims in this review do
