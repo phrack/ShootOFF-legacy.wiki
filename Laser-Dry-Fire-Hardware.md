@@ -24,4 +24,4 @@ AIMTech makes bore inserts for handguns and shotguns, and barrel mounted systems
 
 Review: http://www.thetruthaboutguns.com/2013/12/foghorn/gear-review-aimtech-laser-training-system/
 
-The cost claims in this review seem to show a general ignorance of the large laser dry fire training market.
+The cost claims in this review seem to show ignorance of the larger laser dry fire training market.
