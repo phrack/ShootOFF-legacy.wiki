@@ -6,7 +6,7 @@ YouTube: http://www.youtube.com/channel/UC8vMpX8x-crjduJ99TR3sAA
 [Getting Started](https://github.com/phrack/ShootOFF/wiki/Getting-Started)<br/>
 [Adding a Virtual Target](https://github.com/phrack/ShootOFF/wiki/Adding-A-Virtual-Target)<br/>
 [Shot Timer](https://github.com/phrack/ShootOFF/wiki/Shot-Timer)<br/>
-[Officially Supported Training Protocols](https://github.com/phrack/ShootOFF/wiki/Officially-Supported-Training-Protocols)</br>
+[Officially Supported Training Protocols](https://github.com/phrack/ShootOFF/wiki/Officially-Supported-Training-Protocols)<br/>
 [Creating a Virtual Target](https://github.com/phrack/ShootOFF/wiki/Creating-A-Virtual-Target)<br/>
 [Tag Semantics](https://github.com/phrack/ShootOFF/wiki/Tag-Semantics)<br/>
 [Testing Virtual Targets, Tags, and Training Protocols](https://github.com/phrack/ShootOFF/wiki/Testing-Virtual-Targets,-Tags,-and-Training-Protocols)<br/>
