@@ -1,5 +1,6 @@
 Contact: project.shootoff@gmail.com <br/>
 YouTube: http://www.youtube.com/channel/UC8vMpX8x-crjduJ99TR3sAA
+Landing Page: http://phrack.github.io/ShootOFF/
 
 ### Using ShootOFF 
 
