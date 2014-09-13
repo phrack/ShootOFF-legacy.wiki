@@ -30,9 +30,7 @@ People have mentioned a lot of really cool ideas to us that have not made any ve
 * Create a training protocol that simulates an Appleseed session.
 * Use the edge detection algorithms available in OpenCV to automatically line up targets on the webcam feed and draw initial target regions in the target editor.
 * Present additional diagnostic information to help a shooter with their trigger pull.
-* Use speech-to-text to allow the user to call out common ShootOFF commands (e.g. clear shots).
-* Add a configurable "virtual" magazine to force reloads.
-* Add configurable, random malfunctions to help people practice malfunction drills.
+* Use speech-to-text to allow the user to call out common ShootOFF commands (e.g. reset).
 
 ### Your YouTube video(s) suck, why don't you make better ones?
 
