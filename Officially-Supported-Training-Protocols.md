@@ -12,7 +12,7 @@ Description: Shoot for Score is intended to make practicing trigger control a mo
 
 Added in ShootOFF 1.0
 
-Targets: Any target whose regions are annoted with subregion names (e.g. SimpleBullseye_five_small)
+Targets: Any target whose regions are annoted with subregion names (e.g. SimpleBullseye_five_small, IPSC, USPSA)
 
 Description: Random Shoot is intended to help you practice quickly acquiring varying targets. This protocol is used with targets that have regions with distinct names. Print out one of the supported targets and tape it to your wall. Add the corresponding [virtual target](https://github.com/phrack/ShootOFF/wiki/Adding-A-Virtual-Target) before turning on the protocol. After the protocol is turned on with an approriate target, ShootOFF will call out a random string of subtargets. You must shoot these targets in the stated order. If you miss the target you are supposed to shoot, ShootOFF will repeat the name. After you finish with the current string, ShootOFF will generate another random string and you can go again.
 
