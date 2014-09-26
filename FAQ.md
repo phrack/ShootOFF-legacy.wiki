@@ -1,3 +1,11 @@
+### Does ShootOFF contain malware? Why does it close as soon as I try to run it?
+
+The source code is availalble, thus you can look at it yourself and confirm it does not contain malware. Some Windows antivirus software packages falsely detect ShootOFF as being malware using a generic and overly aggressive heuristic due to the use of Pyinstaller:
+
+http://www.pyinstaller.org/ticket/599
+
+Some of these antivirus "solutions" will automatically terminate applications they detect as malware.
+
 ### Will ShootOFF work with my laser trainer?
 
 ShootOFF is not intended to lock you into any specific hardware because [vendor lock-in](http://en.wikipedia.org/wiki/Vendor_lock-in) is gross. As a result, you should be able to use ShootOFF with any laser trainer where pulling the trigger makes a laser turn on, although you may need to do a bit of additional [configuration](https://github.com/phrack/ShootOFF/wiki/Configuration) to make shot detection work well with your trainer.
@@ -26,7 +34,6 @@ OpenCV and Python are both supported fairly well on Android. It is likely that S
 
 People have mentioned a lot of really cool ideas to us that have not made any version's roadmap because we are currently more interested in maturing the basic features of ShootOFF and in growing the user and contributor base. If you'd like to take a shot at implementing your idea, pull requests are always welcome and we're happy to help as long as you are seriously contributing. Here are examples of cool ideas we've received:
 
-* Use a projector to display targets instead of printing them out on paper. This would eliminate the need to manually overlay virtual targets because ShootOFF would know exactly what targets it is projecting and where they are. This would also allow for animated targets.
 * Create a training protocol that simulates an Appleseed session.
 * Use the edge detection algorithms available in OpenCV to automatically line up targets on the webcam feed and draw initial target regions in the target editor.
 * Present additional diagnostic information to help a shooter with their trigger pull.
