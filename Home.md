@@ -8,6 +8,7 @@ Landing Page: http://phrack.github.io/ShootOFF/
 [Adding a Virtual Target](https://github.com/phrack/ShootOFF/wiki/Adding-A-Virtual-Target)<br/>
 [Shot Timer](https://github.com/phrack/ShootOFF/wiki/Shot-Timer)<br/>
 [Officially Supported Training Protocols](https://github.com/phrack/ShootOFF/wiki/Officially-Supported-Training-Protocols)<br/>
+[Using the Projector Arena](https://github.com/phrack/ShootOFF/wiki/Using-the-Projector-Arena)<br/>
 [Creating a Virtual Target](https://github.com/phrack/ShootOFF/wiki/Creating-A-Virtual-Target)<br/>
 [Tag Semantics](https://github.com/phrack/ShootOFF/wiki/Tag-Semantics)<br/>
 [Testing Virtual Targets, Tags, and Training Protocols](https://github.com/phrack/ShootOFF/wiki/Testing-Virtual-Targets,-Tags,-and-Training-Protocols)<br/>
