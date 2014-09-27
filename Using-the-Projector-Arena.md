@@ -1,0 +1,9 @@
+The Projector Arena is used for animated targets and can be accessed under the Projector menu on the main ShootOFF window.
+
+You do not need to use a projector if you have an external monitor or TV you can connect your computer to that you don't mind shooting at. Note that it may be difficult to detect shots on some display surfaces -- shiny tends to be fine but some matte surfaces absorb a lot of the laser light. If you would like to buy a projector, we recommend selecting one where the brightness can be configured and whose native resolution is at least 800x600 to ensure the arena has enough space. Smaller resolutions will work too, they just aren't as convenient. At the time of this writing, projectors with resolutions of 800x600 start at about $250. 
+
+Click Projector -> Start Arena to open the Projector Arena. Move the arena to your external display (e.g. the projector, monitor, or TV) and hit F11 to put the arena in fullscreen mode. Hitting F11 again will exit fullscreen mode. Point your webcam at the external display or projection and click Projector -> Calibrate to start calibrating. The calibration process is how ShootOFF learns where the arena is and what its bounds are to detect shots on the arena. Your goal is to adjust brightness levels, lighting conditions in the room, and camera placement until the white triangle in the top left is green, the white rectangle in the bottom right is red, and the yellow box accurately reflects the bounds of the arena as seen on the webcam feed on the main ShootOFF window. Hit Projector -> Stop Calibrating to end calibration. 
+
+![Projector Calibration](http://i.imgur.com/UB5240g.png)
+
+Add targets to the Projector Arena under Projector -> Add Targets and use training protocols as normal. Shoot at the arena on the external display or projection.
