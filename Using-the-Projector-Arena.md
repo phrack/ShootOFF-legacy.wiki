@@ -8,4 +8,6 @@ To use a projector: Click Projector -> Start Arena to open the Projector Arena. 
 
 ![Projector Calibration](http://i.imgur.com/UB5240g.png)
 
+The webcam should be as square with the projection or external display as possible (i.e. the borders of the projector arena should be as parallel as possible with the borders of the webcam feed when viewed on the main ShootOFF window). If the two are not square some areas of the projector will be washed out which will harm ShootOFF's ability to detect calibration markers. If ShootOFF cannot detect the triangle and the rectangle it's often a lighting issue or the webcam and projector are far out of alignment. If ShootOFF can detect the triangle but not the rectangle it's often a smaller alignment issue.
+
 Add targets to the Projector Arena under Projector -> Add Targets and use training protocols as normal. Shoot at the arena on the external display or projection.
