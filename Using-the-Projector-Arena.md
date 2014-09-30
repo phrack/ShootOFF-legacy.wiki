@@ -4,7 +4,14 @@ While using a projector is highly recommended, you may be able to get away witho
 
 <b>It is significantly harder to use the projector arena with a webcam built into a monitor both because the monitor adds light interference and because it's essentially impossible to get everything lined up correctly. Save yourself a little sanity and don't try to use projector features unless you have an external webcam.</b>
 
-To use a projector: Click Projector -> Start Arena to open the Projector Arena. Move the arena to your external display (e.g. the projector, monitor, or TV) and hit F11 to put the arena in fullscreen mode. Hitting F11 again will exit fullscreen mode. Point your webcam at the external display or projection and click Projector -> Calibrate to start calibrating. The calibration process is how ShootOFF learns where the arena is and what its bounds are to detect shots on the arena. Your goal is to adjust brightness levels, lighting conditions in the room, and camera placement until the white triangle in the top left is green, the white rectangle in the bottom right is red, and the yellow box accurately reflects the bounds of the arena as seen on the webcam feed on the main ShootOFF window. Hit Projector -> Stop Calibrating to end calibration. 
+To use a projector: click Projector -> Start Arena to open the Projector Arena. Move the arena to your external display (e.g. the projector, monitor, or TV) and hit F11 to put the arena in fullscreen mode. Hitting F11 again will exit fullscreen mode. Point your webcam at the external display or projection and click Projector -> Calibrate to start calibrating. The calibration process is how ShootOFF learns where the arena is and what its bounds are to detect shots on the arena. Your goal is to adjust brightness levels, lighting conditions in the room, the calibration threshold, and camera placement until the white triangle in the top left is green, the white rectangle in the bottom right is red, and the yellow box accurately reflects the bounds of the arena as seen on the webcam feed on the main ShootOFF window. Hit Projector -> Stop Calibrating to end calibration. 
+
+The basic calibration process is:
+
+1. Ensure your webcam is placed such that the webcam feed on the main ShootOFF window is showing essentially only the external display.
+2. Ensure the camera and the external display are square with each other (see additional information below).
+3. Ensure shots are detected on the external display (tweak [laser intensity](https://github.com/phrack/ShootOFF/wiki/Configuration) and light conditions until true).
+4. Turn on calibration. At this point a slider will appear on bottom left corner of the main ShootOFF window which you can use to adjust the threshold for detecting the calibration shapes. In our testing a threshold around 150 works well for projectors while values around 200 work well for a monitor or TV. You may need to dim lights in the room and adjust the brightness of your camera and/or projector get a calibration lock.
 
 ![Projector Calibration](http://i.imgur.com/UB5240g.png)
 
