@@ -19,10 +19,11 @@ Clicking OK will update your settings for the current ShootOFF session and persi
 
 Preferences set on the command line are not persisted across ShootOFF sessions. If you want to persist setting changes, edit settings.conf or use the GUI configuration option.
 
-There is an additional configuration option available on the command line that cannot be accessed from the GUI. From the command line you can turn on debug mode, which will print additional debug messages that may be helpful in troubleshooting problems and enables [click-to-shoot](https://github.com/phrack/ShootOFF/wiki/Testing-Virtual-Targets,-Tags,-and-Training-Protocols). 
+There are additional configuration options available on the command line that cannot be accessed from the GUI. From the command line you can turn on debug mode, which will print additional debug messages that may be helpful in troubleshooting problems and enables [click-to-shoot](https://github.com/phrack/ShootOFF/wiki/Testing-Virtual-Targets,-Tags,-and-Training-Protocols). You can also set the camera number to use on the command line. The default camera is number 0 and the numbers go up from there.
 
 Options:
 
+* <b>Set Camera Number:</b> -v, --vidcam <br/> Example: ./shootoff.py -v 1 <br/> Example: ./shootoff.py --vidcam 1
 * <b>Enable Debug Mode:</b> -d, --debug <br/> Example: ./shootoff.py -d <br/> Example: ./shootoff.py --debug
 * <b>Shot Detection Rate:</b> -r, --detection-rate <br/> Example: ./shootoff.py -r 200 <br/> Example: ./shootoff.py --detection-rate 200
 * <b>Laser Intensity Threshold:</b> -i, --laser-intensity <br/> Example: ./shootoff.py -i 230 <br/> Example: ./shootoff.py --laser-intensity 230
