@@ -23,3 +23,4 @@ Command tags are in the form command:method_name(parameter1, ..., parameterN) wh
 * <b>animate</b> and <b>animate(region_name)</b>: when no parameter is specified, attempt to run the animation for the tagged region. When a paramater is specified, attempt to run the animation for the region whose name is specified. (Added in 2.0)
 * <b>reset</b>: performs the same operation as clicking the "Reset" button, which deletes all shot markers on the webcam feed and resets whatever training protocol is loaded. (Added in 1.0 -- change from clear_shots to reset in 1.5)
 * <b>play_sound(sound_file)</b>: plays sound_file, a .wav file accessible to ShootOFF, over the user's speakers (e.g. play_sound(sounds/metal_clang.wav) ). (Added in 1.1)
+* <b>reverse</b>: tells ShootOFF to play an animation in reverse if the last frame is shown. This is useful for things like pepper popper plates that can swing left or right depending on the side they are currently on. (Added in 2.1)
