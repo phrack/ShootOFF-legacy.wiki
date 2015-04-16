@@ -38,4 +38,4 @@ Added in ShootOFF 2.1: https://github.com/phrack/ShootOFF/issues/109
 
 Targets: None required, this protocol adds its own targets
 
-Description: This protocol only works on the projector arena. It will randomly add between 0 and 3 shoot targets and 0 and 3 don't shoot targets. You have 10 seconds to shoot the targets with a bright red ring around them without shooting targets that have a dark red ring around them. Not hitting a shoot target in the provided amount of time counts against you, as does shooting a don't shoot target. After 10 seconds have elapsed, a new random set of targets is presented.
+Description: This protocol only works on the projector arena. It will randomly add between 0 and 3 shoot targets and 0 and 3 don't shoot targets. You have 10 seconds to shoot the targets with a grey ring around them without shooting targets that have a red ring around them. Not hitting a shoot target in the provided amount of time counts against you, as does shooting a don't shoot target. After 10 seconds have elapsed, a new random set of targets is presented.
