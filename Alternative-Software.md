@@ -4,7 +4,7 @@ There is another open source project for laser dry fire training here:
 
 [GitHub](https://github.com/laabicz/HomeLESS)
 
-HomeLESS is licensed under the GPL instead of BSD and is written in the Processing programming language. ShootOFF has a more advanced virtual targeting and training system. 
+HomeLESS is licensed under the GPL instead of BSD and is written in the Processing programming language. 
 
 LASR and OCATS are two commercial systems with feature sets comparable to ShootOFF:
 
