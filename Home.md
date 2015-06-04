@@ -1,3 +1,5 @@
+This wiki belongs to the Python version of ShootOFF, which has been retired. Please visit the repository at https://github.com/phrack/ShootOFF. Note this one is now named ShootOFF-legacy.
+
 Contact: project.shootoff@gmail.com <br/>
 YouTube: http://www.youtube.com/channel/UC8vMpX8x-crjduJ99TR3sAA <br/>
 Landing Page: http://phrack.github.io/ShootOFF/ <br/>
